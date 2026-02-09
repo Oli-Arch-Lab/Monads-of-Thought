@@ -1,10 +1,14 @@
-# Monads of Thought
+# Monads-of-Thought 🌿
 
-This repository introduces the "Monads" methodology for structuring and composing cognitive processes in computational and design contexts. The approach treats modular thinking units (monads) as composable, inspectable agents that form larger reasoning networks.
+## Overview
+Monads-of-Thought is a conceptual framework to **map human intuition and ideas**. Each monad represents a thought unit connected to others, creating a network of insight.
 
-Core ideas:
-- Composability: small, testable thinking units that combine predictably.
-- Traceability: explicit interfaces and state so internal reasoning is auditable.
-- Iteration: monads can be refined through experiments and case studies.
+## Example Monad
+- **Idea:** Urban Flow Optimization  
+- **Connections:** AI-assisted layout, Human intuition sketch, Post-Cartesian logic  
+- **Visualization:** diagram/monad_network_1.png
 
-See the diagrams/ folder for conceptual visuals and case-studies/ for example thought experiments.
+## Next Step
+1. Sketch an urban area (croquis)  
+2. Map ideas into Monads  
+3. Observe AI suggestions for optimization
